@@ -1,0 +1,9 @@
+D:\JetBrains\CLion_2025.1\bin\cmake\win\x64\bin\cmake.exe -DCMAKE_BUILD_TYPE=Debug --preset Debug -S D:\RoboMaster\targetCar -B D:\RoboMaster\targetCar\build\Debug
+Preset CMake variables:
+
+  CMAKE_TOOLCHAIN_FILE:FILEPATH="D:/RoboMaster/targetCar/cmake/gcc-arm-none-eabi.cmake"
+
+Build type: Debug
+-- Configuring done (0.1s)
+-- Generating done (0.1s)
+-- Build files have been written to: D:/RoboMaster/targetCar/build/Debug
